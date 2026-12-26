@@ -2,7 +2,7 @@
 
 [![make.fun · u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d](https://make.fun/badge/u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d)
 
-My entry for the make.fun bounty **Still Packed From June** (u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d), deadline 2026-12-26 19:25 Asia/Shanghai, $2 pool, 10 places paid.
+This is my submission for the make.fun bounty **Still Packed From June** (u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d), closing 2026-12-26 19:25 Asia/Shanghai, with a $2 pool across 10 paid places.
 
 > You packed me for a new life in June, never unpacked, and now I hold three shirts, one charger, and all your postponed decisions.
 
