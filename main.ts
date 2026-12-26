@@ -1,5 +1,5 @@
 // Still Packed From June — submission for u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d.
-// The suitcase lists both the trip and the avoidance.
+// The suitcase inventories both the trip and the avoidance.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
